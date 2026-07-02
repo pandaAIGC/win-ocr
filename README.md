@@ -85,8 +85,6 @@ print(text)
 - This is local OCR: images are sent only to the Windows OCR runtime.
 - ROI values are `x,y,width,height` in pixels.
 - OCR results are cached by image hash, ROI, and language in `.winocr-cache/`.
-- The project intentionally does not ship generated binaries. Build from source
-  before publishing releases.
 
 ## License
 
