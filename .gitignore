@@ -1,0 +1,32 @@
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.venv/
+venv/
+dist/
+build/
+*.egg-info/
+
+# Local OCR runtime/cache output
+.winocr-cache/
+ocr_cache/
+output/
+
+# .NET build output
+dotnet/**/bin/
+dotnet/**/obj/
+
+# Local samples and private input files
+samples/
+private/
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.tif
+*.tiff
+*.bmp
+!examples/.gitkeep
