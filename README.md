@@ -6,10 +6,6 @@ Win OCR is a small, local Windows OCR toolkit. It wraps the built-in
 - a tiny .NET CLI (`WinOcrCli`)
 - a Python package (`winocr`) for full-image OCR, ROI OCR, batch OCR, and caching
 
-It was extracted from a larger private importer project and cleaned so it can be
-published independently. This repository does not include credentials, local
-paths, private logs, OCR caches, or user documents.
-
 ## Requirements
 
 - Windows 10/11
